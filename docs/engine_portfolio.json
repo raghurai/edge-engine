@@ -1,0 +1,1128 @@
+{
+ "started": "2026-10-29",
+ "cash": 2116.529999999996,
+ "open": [
+  {
+   "symbol": "MU",
+   "entry_date": "2026-11-19",
+   "entry": 700.63,
+   "shares": 6,
+   "cost": 4203.78,
+   "expected_40d": -0.22,
+   "why": [
+    "down since its report",
+    "industry in uptrends",
+    "high beta"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 756.7,
+   "value": 4540.2,
+   "pnl": 336.42,
+   "ret_pct": 8.0,
+   "days_left": 6,
+   "rank": 99
+  },
+  {
+   "symbol": "KLIC",
+   "entry_date": "2026-11-19",
+   "entry": 62.11,
+   "shares": 78,
+   "cost": 4844.58,
+   "expected_40d": -0.22,
+   "why": [
+    "industry in uptrends",
+    "earnings growing",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 57.89,
+   "value": 4515.42,
+   "pnl": -329.16,
+   "ret_pct": -6.79,
+   "days_left": 6,
+   "rank": 99
+  },
+  {
+   "symbol": "AMAT",
+   "entry_date": "2026-11-19",
+   "entry": 343.82,
+   "shares": 14,
+   "cost": 4813.48,
+   "expected_40d": -0.22,
+   "why": [
+    "industry in uptrends",
+    "industry weak for six months",
+    "sold overnight all quarter"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 309.83,
+   "value": 4337.62,
+   "pnl": -475.86,
+   "ret_pct": -9.89,
+   "days_left": 6,
+   "rank": 100
+  },
+  {
+   "symbol": "SIMO",
+   "entry_date": "2026-11-20",
+   "entry": 134.89,
+   "shares": 36,
+   "cost": 4856.04,
+   "expected_40d": -0.22,
+   "why": [
+    "industry in uptrends",
+    "down since its report",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 149.56,
+   "value": 5384.16,
+   "pnl": 528.12,
+   "ret_pct": 10.88,
+   "days_left": 7,
+   "rank": 95
+  },
+  {
+   "symbol": "MRVL",
+   "entry_date": "2026-11-20",
+   "entry": 132.27,
+   "shares": 36,
+   "cost": 4761.72,
+   "expected_40d": -0.22,
+   "why": [
+    "down since its report",
+    "industry in uptrends",
+    "high beta"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 149.06,
+   "value": 5366.16,
+   "pnl": 604.44,
+   "ret_pct": 12.69,
+   "days_left": 7,
+   "rank": 100
+  },
+  {
+   "symbol": "NVDA",
+   "entry_date": "2026-11-20",
+   "entry": 142.38,
+   "shares": 34,
+   "cost": 4840.92,
+   "expected_40d": -0.22,
+   "why": [
+    "industry weak for six months",
+    "industry in uptrends",
+    "peers beating earnings"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 127.39,
+   "value": 4331.26,
+   "pnl": -509.66,
+   "ret_pct": -10.53,
+   "days_left": 7,
+   "rank": 100
+  },
+  {
+   "symbol": "ASX",
+   "entry_date": "2026-11-23",
+   "entry": 32.17,
+   "shares": 152,
+   "cost": 4889.84,
+   "expected_40d": -0.21,
+   "why": [
+    "down since its report",
+    "industry in uptrends",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 31.18,
+   "value": 4740.12,
+   "pnl": -149.72,
+   "ret_pct": -3.06,
+   "days_left": 8,
+   "rank": 99
+  },
+  {
+   "symbol": "UMC",
+   "entry_date": "2026-11-23",
+   "entry": 14.47,
+   "shares": 338,
+   "cost": 4890.86,
+   "expected_40d": -0.21,
+   "why": [
+    "industry in uptrends",
+    "down since its report",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 13.14,
+   "value": 4441.32,
+   "pnl": -449.54,
+   "ret_pct": -9.19,
+   "days_left": 8,
+   "rank": 99
+  },
+  {
+   "symbol": "ICHR",
+   "entry_date": "2026-11-23",
+   "entry": 31.48,
+   "shares": 156,
+   "cost": 4910.88,
+   "expected_40d": -0.21,
+   "why": [
+    "industry in uptrends",
+    "down on the quarter",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 25.89,
+   "value": 4038.84,
+   "pnl": -872.04,
+   "ret_pct": -17.76,
+   "days_left": 8,
+   "rank": 92
+  },
+  {
+   "symbol": "CCJ",
+   "entry_date": "2026-11-24",
+   "entry": 59.34,
+   "shares": 80,
+   "cost": 4746.8,
+   "expected_40d": -0.21,
+   "why": [
+    "industry weak for six months",
+    "industry in downtrends",
+    "moves with the market"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 63.52,
+   "value": 5082.0,
+   "pnl": 334.8,
+   "ret_pct": 7.05,
+   "days_left": 9,
+   "rank": 86
+  },
+  {
+   "symbol": "UCTT",
+   "entry_date": "2026-11-25",
+   "entry": 33.04,
+   "shares": 142,
+   "cost": 4691.68,
+   "expected_40d": -0.21,
+   "why": [
+    "industry in uptrends",
+    "down on the quarter",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 34.82,
+   "value": 4944.44,
+   "pnl": 252.76,
+   "ret_pct": 5.39,
+   "days_left": 10,
+   "rank": 100
+  },
+  {
+   "symbol": "AMD",
+   "entry_date": "2026-11-30",
+   "entry": 431.57,
+   "shares": 11,
+   "cost": 4747.27,
+   "expected_40d": -0.25,
+   "why": [
+    "industry in uptrends",
+    "strong 12-month momentum",
+    "industry weak for six months"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 420.17,
+   "value": 4621.87,
+   "pnl": -125.4,
+   "ret_pct": -2.64,
+   "days_left": 12,
+   "rank": 99
+  },
+  {
+   "symbol": "GFS",
+   "entry_date": "2026-11-30",
+   "entry": 38.39,
+   "shares": 129,
+   "cost": 4952.31,
+   "expected_40d": -0.25,
+   "why": [
+    "industry in uptrends",
+    "industry weak for six months",
+    "sold overnight all quarter"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 36.88,
+   "value": 4758.16,
+   "pnl": -194.15,
+   "ret_pct": -3.92,
+   "days_left": 12,
+   "rank": 99
+  },
+  {
+   "symbol": "VLO",
+   "entry_date": "2026-12-01",
+   "entry": 352.43,
+   "shares": 14,
+   "cost": 4934.02,
+   "expected_40d": -0.25,
+   "why": [
+    "industry in uptrends",
+    "strong 12-month momentum",
+    "earnings growing"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 332.39,
+   "value": 4653.46,
+   "pnl": -280.56,
+   "ret_pct": -5.69,
+   "days_left": 13,
+   "rank": 100
+  },
+  {
+   "symbol": "PSX",
+   "entry_date": "2026-12-01",
+   "entry": 254.14,
+   "shares": 19,
+   "cost": 4828.66,
+   "expected_40d": -0.25,
+   "why": [
+    "earnings growing",
+    "strong 12-month momentum",
+    "well off its 52-week low"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 236.36,
+   "value": 4490.84,
+   "pnl": -337.82,
+   "ret_pct": -7.0,
+   "days_left": 13,
+   "rank": 100
+  },
+  {
+   "symbol": "ASML",
+   "entry_date": "2026-12-01",
+   "entry": 1321.4,
+   "shares": 3,
+   "cost": 3964.2,
+   "expected_40d": -0.25,
+   "why": [
+    "moves with the market",
+    "tight daily ranges",
+    "high beta"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 1312.98,
+   "value": 3938.94,
+   "pnl": -25.26,
+   "ret_pct": -0.64,
+   "days_left": 13,
+   "rank": 97
+  },
+  {
+   "symbol": "DK",
+   "entry_date": "2026-12-02",
+   "entry": 55.53,
+   "shares": 91,
+   "cost": 5053.23,
+   "expected_40d": -0.25,
+   "why": [
+    "industry in uptrends",
+    "earnings growing",
+    "strong 12-month momentum"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 53.08,
+   "value": 4830.28,
+   "pnl": -222.95,
+   "ret_pct": -4.41,
+   "days_left": 14,
+   "rank": 99
+  },
+  {
+   "symbol": "SUNB",
+   "entry_date": "2026-12-02",
+   "entry": 81.79,
+   "shares": 61,
+   "cost": 4989.19,
+   "expected_40d": -0.25,
+   "why": [
+    "lightly shorted",
+    "tight daily ranges",
+    "near its 52-week high"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 78.34,
+   "value": 4779.05,
+   "pnl": -210.15,
+   "ret_pct": -4.21,
+   "days_left": 14,
+   "rank": 99
+  },
+  {
+   "symbol": "MPC",
+   "entry_date": "2026-12-02",
+   "entry": 376.91,
+   "shares": 13,
+   "cost": 4899.83,
+   "expected_40d": -0.25,
+   "why": [
+    "earnings growing",
+    "strong 12-month momentum",
+    "well off its 52-week low"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 347.69,
+   "value": 4519.97,
+   "pnl": -379.86,
+   "ret_pct": -7.75,
+   "days_left": 14,
+   "rank": 100
+  },
+  {
+   "symbol": "CASY",
+   "entry_date": "2026-12-04",
+   "entry": 712.79,
+   "shares": 7,
+   "cost": 4989.56,
+   "expected_40d": -0.25,
+   "why": [
+    "sold overnight all quarter",
+    "tight daily ranges",
+    "stock-specific swings"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 739.88,
+   "value": 5179.16,
+   "pnl": 189.63,
+   "ret_pct": 3.8,
+   "days_left": 16,
+   "rank": 58
+  }
+ ],
+ "closed": [
+  {
+   "symbol": "PENG",
+   "entry_date": "2026-11-30",
+   "entry": 41.53,
+   "shares": 120,
+   "cost": 4984.2,
+   "expected_40d": -0.25,
+   "why": [
+    "industry in uptrends",
+    "down since its report",
+    "well off its 52-week low"
+   ],
+   "hold": 21,
+   "source": "brain \u00b7 monthly model",
+   "price": 46.38,
+   "value": 5565.0,
+   "pnl": 236.4,
+   "ret_pct": 4.76,
+   "days_left": 18,
+   "rank": 4,
+   "exit_date": "2026-12-04",
+   "exit": 43.51,
+   "excess_pct": 4.47,
+   "reason": "dropped onto the avoid list"
+  },
+  {
+   "symbol": "UFI",
+   "entry_date": "2026-10-30",
+   "entry": 6.23,
+   "shares": 2,
+   "cost": 12.46,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 40%, +12.3% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 6.23,
+   "value": 12.46,
+   "pnl": -1.16,
+   "ret_pct": -9.31,
+   "days_left": 0,
+   "rank": null,
+   "exit_date": "2026-12-01",
+   "exit": 5.65,
+   "excess_pct": -6.58,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "IDCC",
+   "entry_date": "2026-10-30",
+   "entry": 314.89,
+   "shares": 4,
+   "cost": 1259.56,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 74%, +4.4% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 314.89,
+   "value": 1259.56,
+   "pnl": -210.28,
+   "ret_pct": -16.69,
+   "days_left": 0,
+   "rank": 77,
+   "exit_date": "2026-12-01",
+   "exit": 262.32,
+   "excess_pct": -14.25,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "H",
+   "entry_date": "2026-10-30",
+   "entry": 181.89,
+   "shares": 26,
+   "cost": 4729.14,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 84%, +6.0% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 181.89,
+   "value": 4729.14,
+   "pnl": 108.68,
+   "ret_pct": 2.3,
+   "days_left": 0,
+   "rank": 74,
+   "exit_date": "2026-12-01",
+   "exit": 186.07,
+   "excess_pct": 4.88,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "GDYN",
+   "entry_date": "2026-10-30",
+   "entry": 12.57,
+   "shares": 388,
+   "cost": 4877.16,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 140%, +8.6% on the day",
+    "strong day-0 reaction",
+    "gross margin +1.8pt"
+   ],
+   "price": 14.46,
+   "value": 5608.54,
+   "pnl": 675.12,
+   "ret_pct": 13.84,
+   "days_left": 1,
+   "rank": 63,
+   "exit_date": "2026-12-01",
+   "exit": 14.31,
+   "excess_pct": 16.45,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "FINW",
+   "entry_date": "2026-10-29",
+   "entry": 13.22,
+   "shares": 378,
+   "cost": 4997.16,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 300%, +5.4% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 13.22,
+   "value": 4997.16,
+   "pnl": 366.66,
+   "ret_pct": 7.34,
+   "days_left": 0,
+   "rank": null,
+   "exit_date": "2026-11-30",
+   "exit": 14.19,
+   "excess_pct": 11.95,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "STNG",
+   "entry_date": "2026-10-29",
+   "entry": 95.05,
+   "shares": 52,
+   "cost": 4942.6,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 36%, +4.1% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 95.05,
+   "value": 4942.6,
+   "pnl": -790.4,
+   "ret_pct": -15.99,
+   "days_left": 0,
+   "rank": 79,
+   "exit_date": "2026-11-30",
+   "exit": 79.85,
+   "excess_pct": -11.07,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "BLCO",
+   "entry_date": "2026-10-29",
+   "entry": 20.5,
+   "shares": 243,
+   "cost": 4981.5,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 62%, +15.8% on the day",
+    "strong day-0 reaction",
+    "gross margin +2.5pt"
+   ],
+   "price": 20.5,
+   "value": 4981.5,
+   "pnl": 40.09,
+   "ret_pct": 0.8,
+   "days_left": 0,
+   "rank": 52,
+   "exit_date": "2026-11-30",
+   "exit": 20.66,
+   "excess_pct": 5.68,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "ETSY",
+   "entry_date": "2026-10-29",
+   "entry": 91.25,
+   "shares": 54,
+   "cost": 4927.5,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 46%, +5.4% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 79.54,
+   "value": 4295.16,
+   "pnl": -642.33,
+   "ret_pct": -13.04,
+   "days_left": 1,
+   "rank": 92,
+   "exit_date": "2026-11-30",
+   "exit": 79.36,
+   "excess_pct": -8.2,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "AER",
+   "entry_date": "2026-10-29",
+   "entry": 158.94,
+   "shares": 31,
+   "cost": 4927.14,
+   "expected_40d": 7.4,
+   "why": [
+    "beat by 44%, +3.7% on the day",
+    "gross margin +6.2pt"
+   ],
+   "price": 171.3,
+   "value": 5310.3,
+   "pnl": 413.39,
+   "ret_pct": 8.39,
+   "days_left": 1,
+   "rank": 77,
+   "exit_date": "2026-11-30",
+   "exit": 172.28,
+   "excess_pct": 13.22,
+   "reason": "held 21 days"
+  },
+  {
+   "symbol": "TDOC",
+   "entry_date": "2026-10-29",
+   "entry": 8.85,
+   "shares": 564,
+   "cost": 4991.4,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 35%, +6.9% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 7.53,
+   "value": 4246.92,
+   "pnl": -879.84,
+   "ret_pct": -17.63,
+   "days_left": 3,
+   "rank": 45,
+   "exit_date": "2026-11-25",
+   "exit": 7.29,
+   "excess_pct": -8.72,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "FCN",
+   "entry_date": "2026-10-30",
+   "entry": 183.93,
+   "shares": 26,
+   "cost": 4782.18,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 45%, +13.6% on the day",
+    "strong day-0 reaction",
+    "gross margin +0.6pt"
+   ],
+   "price": 183.93,
+   "value": 4782.18,
+   "pnl": 665.08,
+   "ret_pct": 13.91,
+   "days_left": 4,
+   "rank": 34,
+   "exit_date": "2026-11-24",
+   "exit": 209.51,
+   "excess_pct": 18.99,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "AXGN",
+   "entry_date": "2026-10-29",
+   "entry": 49.73,
+   "shares": 100,
+   "cost": 4973.0,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 233%, +31.8% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 49.73,
+   "value": 4973.0,
+   "pnl": 678.0,
+   "ret_pct": 13.63,
+   "days_left": 4,
+   "rank": 49,
+   "exit_date": "2026-11-23",
+   "exit": 56.51,
+   "excess_pct": 20.23,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "BHC",
+   "entry_date": "2026-10-29",
+   "entry": 8.93,
+   "shares": 559,
+   "cost": 4991.87,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 64%, +10.2% on the day",
+    "strong day-0 reaction",
+    "gross margin +2.1pt"
+   ],
+   "price": 8.93,
+   "value": 4991.87,
+   "pnl": -234.78,
+   "ret_pct": -4.7,
+   "days_left": 5,
+   "rank": 43,
+   "exit_date": "2026-11-20",
+   "exit": 8.51,
+   "excess_pct": 2.71,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "COLM",
+   "entry_date": "2026-10-30",
+   "entry": 66.84,
+   "shares": 73,
+   "cost": 4879.32,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 33%, +4.6% on the day",
+    "strong day-0 reaction",
+    "gross margin +7.6pt"
+   ],
+   "price": 74.38,
+   "value": 5429.74,
+   "pnl": 534.0,
+   "ret_pct": 10.94,
+   "days_left": 7,
+   "rank": 47,
+   "exit_date": "2026-11-20",
+   "exit": 74.16,
+   "excess_pct": 16.76,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "STIM",
+   "entry_date": "2026-11-05",
+   "entry": 2.56,
+   "shares": 1,
+   "cost": 2.56,
+   "expected_40d": 8.9,
+   "why": [
+    "beat by 75%, +19.6% on the day",
+    "strong day-0 reaction",
+    "gross margin +4.2pt"
+   ],
+   "price": 1.25,
+   "value": 1.25,
+   "pnl": -1.31,
+   "ret_pct": -51.37,
+   "days_left": 30,
+   "exit_date": "2026-11-19",
+   "exit": 1.25,
+   "excess_pct": -49.48,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "PUMP",
+   "entry_date": "2026-10-29",
+   "entry": 7.88,
+   "shares": 634,
+   "cost": 4995.92,
+   "expected_40d": 4.4,
+   "why": [
+    "beat by 550%, +2.9% on the day"
+   ],
+   "price": 7.05,
+   "value": 4469.7,
+   "pnl": -526.22,
+   "ret_pct": -10.53,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 7.05,
+   "excess_pct": -4.05,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "EXTR",
+   "entry_date": "2026-10-29",
+   "entry": 23.78,
+   "shares": 210,
+   "cost": 4993.8,
+   "expected_40d": 4.4,
+   "why": [
+    "beat by 40%, +2.5% on the day"
+   ],
+   "price": 27.12,
+   "value": 5695.2,
+   "pnl": 699.3,
+   "ret_pct": 14.0,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 27.11,
+   "excess_pct": 20.49,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "ULCC",
+   "entry_date": "2026-10-29",
+   "entry": 6.5,
+   "shares": 769,
+   "cost": 4998.5,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 1000%, +11.6% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 8.04,
+   "value": 6178.91,
+   "pnl": 1165.04,
+   "ret_pct": 23.31,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 8.02,
+   "excess_pct": 29.79,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "STLA",
+   "entry_date": "2026-10-29",
+   "entry": 4.67,
+   "shares": 1070,
+   "cost": 4996.9,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 86%, +13.1% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 3.54,
+   "value": 3787.8,
+   "pnl": -1209.1,
+   "ret_pct": -24.2,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 3.54,
+   "excess_pct": -17.71,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "NNBR",
+   "entry_date": "2026-10-29",
+   "entry": 3.83,
+   "shares": 1305,
+   "cost": 4998.15,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 250%, +8.4% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 2.9,
+   "value": 3784.5,
+   "pnl": -1213.65,
+   "ret_pct": -24.28,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 2.9,
+   "excess_pct": -17.8,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "NEO",
+   "entry_date": "2026-10-29",
+   "entry": 17.48,
+   "shares": 286,
+   "cost": 4999.28,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 200%, +4.2% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 15.27,
+   "value": 4365.79,
+   "pnl": -636.35,
+   "ret_pct": -12.73,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 15.26,
+   "excess_pct": -6.24,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "EVR",
+   "entry_date": "2026-10-29",
+   "entry": 297.6,
+   "shares": 16,
+   "cost": 4761.6,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 64%, +12.5% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 288.23,
+   "value": 4611.68,
+   "pnl": -167.04,
+   "ret_pct": -3.51,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 287.16,
+   "excess_pct": 2.98,
+   "reason": "legacy position the brain ranks in its bottom half"
+  },
+  {
+   "symbol": "COHU",
+   "entry_date": "2026-10-29",
+   "entry": 53.56,
+   "shares": 93,
+   "cost": 4981.08,
+   "expected_40d": 5.9,
+   "why": [
+    "beat by 56%, +4.4% on the day",
+    "strong day-0 reaction"
+   ],
+   "price": 41.26,
+   "value": 3837.18,
+   "pnl": -1143.9,
+   "ret_pct": -22.96,
+   "days_left": 25,
+   "exit_date": "2026-11-19",
+   "exit": 41.26,
+   "excess_pct": -16.48,
+   "reason": "legacy position the brain ranks in its bottom half"
+  }
+ ],
+ "curve": [
+  {
+   "date": "2026-10-29",
+   "equity": 100169.17,
+   "spy_pct": 0.24
+  },
+  {
+   "date": "2026-10-30",
+   "equity": 98620.32,
+   "spy_pct": -1.55
+  },
+  {
+   "date": "2026-11-02",
+   "equity": 99242.38,
+   "spy_pct": -2.03
+  },
+  {
+   "date": "2026-11-03",
+   "equity": 98359.38,
+   "spy_pct": -1.72
+  },
+  {
+   "date": "2026-11-04",
+   "equity": 99523.23,
+   "spy_pct": -0.12
+  },
+  {
+   "date": "2026-11-05",
+   "equity": 94889.75,
+   "spy_pct": -4.45
+  },
+  {
+   "date": "2026-11-06",
+   "equity": 96206.82,
+   "spy_pct": -4.2
+  },
+  {
+   "date": "2026-11-09",
+   "equity": 99914.93,
+   "spy_pct": -1.94
+  },
+  {
+   "date": "2026-11-10",
+   "equity": 99937.33,
+   "spy_pct": -2.3
+  },
+  {
+   "date": "2026-11-11",
+   "equity": 101531.24,
+   "spy_pct": -1.02
+  },
+  {
+   "date": "2026-11-12",
+   "equity": 99941.97,
+   "spy_pct": -1.36
+  },
+  {
+   "date": "2026-11-13",
+   "equity": 99833.65,
+   "spy_pct": -1.74
+  },
+  {
+   "date": "2026-11-16",
+   "equity": 98965.06,
+   "spy_pct": -3.59
+  },
+  {
+   "date": "2026-11-17",
+   "equity": 97935.59,
+   "spy_pct": -4.59
+  },
+  {
+   "date": "2026-11-18",
+   "equity": 98445.97,
+   "spy_pct": -4.86
+  },
+  {
+   "date": "2026-11-19",
+   "equity": 96876.82,
+   "spy_pct": -6.75
+  },
+  {
+   "date": "2026-11-20",
+   "equity": 93214.99,
+   "spy_pct": -10.02
+  },
+  {
+   "date": "2026-11-23",
+   "equity": 99012.01,
+   "spy_pct": -5.87
+  },
+  {
+   "date": "2026-11-24",
+   "equity": 95209.17,
+   "spy_pct": -6.35
+  },
+  {
+   "date": "2026-11-25",
+   "equity": 94922.01,
+   "spy_pct": -6.63
+  },
+  {
+   "date": "2026-11-27",
+   "equity": 97499.67,
+   "spy_pct": -5.05
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 99961.26,
+   "spy_pct": -4.62
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 103507.71,
+   "spy_pct": -3.71
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 102189.6,
+   "spy_pct": -3.75
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 104603.46,
+   "spy_pct": -3.72
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 99933.34,
+   "spy_pct": -5.14
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 96785.21,
+   "spy_pct": -6.06
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 96544.46,
+   "spy_pct": -5.61
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 99096.45,
+   "spy_pct": -5.6
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 94428.66,
+   "spy_pct": -8.36
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 95609.8,
+   "spy_pct": -8.11
+  }
+ ],
+ "spy_start": 767.62,
+ "summary": {
+  "live": true,
+  "equity": 95609.8,
+  "cash": 2116.53,
+  "total_pnl": -4390.2,
+  "day_pnl": 1181.14,
+  "return_pct": -4.39,
+  "spy_pct": -8.11,
+  "open_pnl": -2315.96,
+  "realized": -2074.6,
+  "n_open": 20,
+  "n_closed": 24,
+  "hit_rate": 0.458,
+  "avg_excess": 0.33,
+  "trades_today": 0
+ }
+}
